@@ -7,9 +7,9 @@ Prompt : Lakukan hal yang sama pada modul teori yang ketiga ini, Pahami dulu sec
 ## 1. Konsep & Urgensi Sinkronisasi
 1. Definisi: Koordinasi proses, data, dan sumber daya lintas node agar sistem beroperasi secara konsisten, koheren, dan andal.
 2. Masalah Konkurensi Utama:
-- Data Race (Low-level): Terjadi saat minimal dua thread mengakses lokasi memori fisik yang sama secara bersamaan (minimal satu operasi write) tanpa mekanisme penguncian (mutex/lock), sehingga memicu korupsi memori atau nilai yang hilang (lost update).
-- Race Condition (High-level): Kesalahan pada alur logika bisnis akibat urutan eksekusi yang tidak terprediksi (contoh: dua pengguna membeli stok terakhir barang secara bersamaan, atau penarikan saldo ganda yang membuat saldo minus).
-- Deadlock: Kondisi kebuntuan di mana sekumpulan proses saling menunggu sumber daya yang sedang dipegang oleh proses lain secara melingkar.
+    - Data Race (Low-level): Terjadi saat minimal dua thread mengakses lokasi memori fisik yang sama secara bersamaan (minimal satu operasi write) tanpa mekanisme penguncian (mutex/lock), sehingga memicu korupsi memori atau nilai yang hilang (lost update).
+    - Race Condition (High-level): Kesalahan pada alur logika bisnis akibat urutan eksekusi yang tidak terprediksi (contoh: dua pengguna membeli stok terakhir barang secara bersamaan, atau penarikan saldo ganda yang membuat saldo minus).
+    - Deadlock: Kondisi kebuntuan di mana sekumpulan proses saling menunggu sumber daya yang sedang dipegang oleh proses lain secara melingkar.
 
 3. Tantangan Utama: Latensi dan partisi jaringan (network partitioning), skalabilitas, toleransi kesalahan (fault-tolerance), kontrol konkurensi, konsistensi data, serta perbedaan jam antar mesin.
 
