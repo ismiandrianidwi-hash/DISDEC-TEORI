@@ -1,6 +1,6 @@
 # Materi Minggu 3: Sinkronisasi dan Koordinasi pada Sistem Terdistribusi
 
-Prompt : Lakukan hal yang sama pada modul teori yang ketiga ini, Pahami dulu secara menyeluruh, lalu buat ringkasan dari yang sudah di pahami, sertakan kesimoulannya
+Prompt : Lakukan hal yang sama pada modul teori yang ketiga ini, Pahami dulu secara menyeluruh, lalu buat ringkasan dari yang sudah di pahami, sertakan kesimpulannya
 
 # RINGKASAN
 
